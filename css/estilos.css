@@ -294,7 +294,7 @@ height: 100px;
 }
 .alinear{display: flex;
   align-content: flex-end;
-
+background-color: transparent;
 }
 footer{display: flex;
              justify-content: space-around;
@@ -302,23 +302,28 @@ footer{display: flex;
              background-color: #e86326;
              margin: 0;
              width: 100%;
-
-             padding: 20px 20px;
+box-sizing: border-box;
+             padding: 20px 40px;
              flex-wrap: wrap;
-             gap: 20px;
+             gap: 25px;
 }
-.redess{width: 70px;
+.redess{
+  width: 70px;
        height: 70px;
 
 }
 .marcomapa {
-    width: 300px; /* Ancho fijo para el bloque izquierdo */
-    flex-shrink: 1;
+    flex: 1 1 350px;
+    width: 320px; /* Ancho fijo para el bloque izquierdo */
+  display: flex;
+  justify-content: flex-start;
 }
 
 .marcomapa iframe {
-    width: 300px;
-    height: 300px;
+    width: 100%;
+    max-width: 450px;
+    min-width: 280px;
+    height: 280px;
     border: 3px solid #000;
     border-radius: 12px;
     box-shadow: 4px 4px 0px #68463C;
@@ -327,20 +332,54 @@ footer{display: flex;
 
 /* 2. Las redes sociales en el centro exacto */
 .apps {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-  
+  flex: 1 1 250px;
+  min-width: 250px;      /* Si no entra al lado del mapa, baja a la siguiente línea */
+  display: flex;
+  flex-direction: row;
+  justify-content: center; /* Centradas perfectamente */
+  align-items: center;
+  gap: 15px;
+
 }
 
-.redess {
-    width: 60px;
-    height: 80px;
-}
+
 
 /* 3. El texto de la derecha (Créditos) */
 .cr {
     width: 300px; /* ¡Mismo ancho exacto que el mapa (.marcomapa)! */
-    text-align: right; /* O text-align: center, para que respete el mismo margen */
-    flex-shrink: 0;
+    display: flex;
+    justify-content: flex-end;
+    flex: 1 1 350px
+}
+.cr h2,
+.cr p { display: inline-block;
+        text-align: right;
+        padding: 5px 10px;
+        margin: 0
+
+}
+nav{
+background-color: #DE4604;
+margin: 0;
+display: flex;
+justify-content: space-around;
+  flex-direction: row;
+}
+
+
+
+.rec {
+    color: white; /* Pon aquí el color que quieras (por ejemplo, blanco, negro, #e86326, etc.) */
+    text-decoration: none; /* Opcional: para quitarles la línea de abajo si la tienen */
+}
+
+.rec:hover {
+    color: #A30303; /* El color que quieres que tome cuando pasas el mouse por encima */
+}
+button{color: white;
+   background-color: #6E0303;
+
+}
+button:hover{background-color: #B50505; 
+
 }
