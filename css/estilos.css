@@ -5,24 +5,21 @@ body {
 h1 {
   color: #ffffff;                       /* Letra del título en blanco */
   font-family: 'Arial', sans-serif;     /* Tipografía */
-  font-size: 2.5rem;                    /* Tamaño del texto */
+  font-size: 4rem;                    /* Tamaño del texto */
   font-weight: 700;                     /* Negrita */
   background-color: #e86326;            /* Fondo naranja grueso */
-  width: 100%;                          /* Ocupa todo el ancho */
+  width: 40%;                          /* Ocupa todo el ancho */
   text-align: center;                   /* Centra la letra del título */
   margin: 0;                            /* Elimina márgenes por defecto */
   padding: 30px 40px;                   /* Grosor/espacio interno arriba y abajo */
-  box-sizing: border-box;               /* Mantiene el ancho ajustado */
+
 }
 img {
   max-width: 100%;    /* Hace que la imagen sea responsiva y nunca rebase el ancho de su contenedor */
   height: auto;       /* Mantiene la proporción original para que no se deforme */
 }
 
-.contenedor-seccion {
-text-align: left; /* O quita el flexbox centrado para que fluyan normal */
-margin: 20px 0;
-}
+
 
 /* Estilo para los h2 ajustados al texto */
 h2 {
@@ -35,40 +32,15 @@ display: inline-block;                /* CLAVE: Hace que la barra mida exactamen
 padding: 8px 16px;                    /* Grosor arriba/abajo y espacio a los lados */
 margin: 15px 0 10px 0;                /* Separación con el contenido de arriba y abajo */
 }
-
-
-.infografia-caja-general {
-  background-color: #ffe66d;     /* Color de fondo para todo el bloque (puedes cambiarlo) */
-  border: 2px solid #000000;     /* Contorno negro sólido */
-  border-radius: 12px;           /* Esquinas redondeadas */
-  padding: 25px 30px;            /* Espacio interno para que los li no peguen a los bordes */
-  margin: 20px auto;
-  max-width: 450px;
-  list-style-type: none;         /* Opcional: quita los puntos de la lista si prefieres un look más limpio */
-  box-shadow: 4px 4px 0px #000000; /* Sombra sólida estilo infografía */
-}
-
-/* Espaciado opcional entre cada elemento (li) dentro de la caja */
-.infografia-caja-general li {
-  margin-bottom: 15px;
-}
-
-.infografia-caja-general li:last-child {
-  margin-bottom: 0; /* Elimina el margen del último elemento */
-}
-
 .mapa {
   background-color: #F7774D;      /* El color "azul" que actúa como grosor/fondo */
   color: #FFF9F5;                 /* El color verde del texto */
-  padding: 2px 4px;               /* Un pequeño respiro arriba/abajo y a los lados */
-  display: inline;                /* Hace que solo ocupe el ancho exacto del texto */
-  /* Si quieres que actúe más como un bloque sólido compacto, puedes usar: */
-  box-decoration-break: clone;    /* Evita problemas si el texto pasa a dos renglones */
-  -webkit-box-decoration-break: clone;
+  padding: 5px 6px;               /* Un pequeño respiro arriba/abajo y a los lados */
+
 }
 .caligrafia {
   font-family: 'Great Vibes', cursive; /* Aplica la fuente caligráfica */
-  font-size: 5rem;                   /* Tamaño grande para que luzcan los detalles */
+  font-size: 3rem;                   /* Tamaño grande para que luzcan los detalles */
   color: #ffffff;                      /* Color del texto (puedes cambiarlo a tu gusto) */
 }
 h2 {
@@ -86,17 +58,16 @@ h2 {
 
 /* Estilos para el marco y ajuste de ancho del iframe */
 .video iframe {
-  width: 80%;              /* Ajusta el ancho del iframe (puedes cambiarlo a 100% o píxeles fijos) */
+  width: 100%;              /* Ajusta el ancho del iframe (puedes cambiarlo a 100% o píxeles fijos) */
   max-width: 800px;        /* Evita que crezca demasiado en pantallas grandes */
   border: 3px solid #000000; /* Marco sólido de color negro (puedes cambiar el color y grosor) */
   border-radius: 10px;     /* Esquinas redondeadas para el marco */
   box-shadow: 4px 4px 0px #68463C; /* Sombra opcional para darle estilo */
 }
 .marcomapa {
-  display: flex;
-  justify-content: center; /* Centra el mapa */
-  width: 100%;
-  margin: 20px 0;          /* Separa el mapa de los elementos de arriba y abajo */
+   /* Centra el mapa */
+  width: 50%;
+  margin: 15px 0;          /* Separa el mapa de los elementos de arriba y abajo */
 }
 
 /* Estilos para el marco y el diseño del mapa */
@@ -110,7 +81,7 @@ h2 {
   /* Forzamos a quitar cualquier fondo o sombra heredada */
   background: none !important;
   background-color: transparent !important;
-  box-shadow: none !important;
+
 
   /* Color del texto (puedes cambiarlo si prefieres blanco #fff u otro color) */
   color: #1F0703 !important;
@@ -118,15 +89,15 @@ h2 {
   /* Fuente tipo italiano (Italianno) y tamaño elegante */
   font-family: 'Courgette', cursive !important;
   font-size: 1rem;                 /* Tamaño grande pero controlado para párrafos largos */
-  font-weight: 400;
+  font-weight: 300;
 
   /* Control de ancho para que no se expanda por toda la pantalla (se adapte al mapa) */
-  max-width: 600px;                  /* Ancho máximo similar al del mapa */
-  width: 100%;
+  max-width: 500px;                  /* Ancho máximo similar al del mapa */
+  width: 90%;
 
   /* Centrado perfecto */
   display: block;
-  margin: 20px auto;                 /* Centrado horizontal automático */
+  margin: 25px auto;                /* Centrado horizontal automático */
   text-align: center;                /* Texto centrado dentro de su bloque */
   line-height: 1.1;                  /* Espaciado entre líneas para que la letra caligráfica luzca bien */
 }
@@ -235,4 +206,141 @@ h2 {
   display: inline-block;
   margin-bottom: 8px !important;
 }
-h1:hover {
+.alinear {
+  display: flex;
+  flex-direction: row;        /* Coloca los enlaces uno al lado del otro */
+  justify-content: flex-start; /* Los alinea hacia la izquierda de la barra */
+  align-items: center;
+  gap: 20px;                   /* Espacio de separación entre cada enlace */
+  padding-left: 30px;          /* Margen opcional desde el borde izquierdo */
+}
+
+/* Oculta los saltos de línea (<br>) para que no bajen los enlaces */
+.alinear br {
+  display: none;
+}
+
+/* Estilo para los textos de los enlaces */
+.alinear a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+}
+
+.alinear a:hover {
+  text-decoration: underline;
+}
+.alinear {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 20px !important;
+  width: 100% !important;
+
+  /* Neutraliza cualquier desplazamiento hacia la izquierda que haya más arriba */
+  position: static !important;
+  left: 0 !important;
+  right: auto !important;
+  transform: none !important;
+
+  margin-top: -30px !important;
+  margin-left: 0 !important;
+  padding-left: 25px !important; /* Separa el primer link ("Pizza fugazzeta") del borde izquierdo */
+  box-sizing: border-box !important;
+}
+
+.alinear br {
+  display: none !important;
+}
+
+.alinear a {
+  display: inline-block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  white-space: nowrap !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 0.90rem !important;
+}
+
+.alinear a:hover {
+  text-decoration: underline !important;
+}
+.alinear a:hover {
+  color: red !important;
+}
+header{ display: flex;
+             justify-content: space-around;
+             align-items: center;
+             background-color: #e86326;
+             margin: 0;
+             flex-wrap: wrap;
+
+}
+.redes{ width: 60px;
+       height: 60px;
+}
+.app{display: flex;
+  flex-direction: row;
+}
+.logo{
+width: 100px;
+height: 100px;
+}
+.alinear{display: flex;
+  align-content: flex-end;
+
+}
+footer{display: flex;
+             justify-content: space-around;
+             align-items: center;
+             background-color: #e86326;
+             margin: 0;
+             width: 100%;
+
+             padding: 20px 20px;
+             flex-wrap: wrap;
+             gap: 20px;
+}
+.redess{width: 70px;
+       height: 70px;
+
+}
+.marcomapa {
+    width: 300px; /* Ancho fijo para el bloque izquierdo */
+    flex-shrink: 1;
+}
+
+.marcomapa iframe {
+    width: 300px;
+    height: 300px;
+    border: 3px solid #000;
+    border-radius: 12px;
+    box-shadow: 4px 4px 0px #68463C;
+    display: block;
+}
+
+/* 2. Las redes sociales en el centro exacto */
+.apps {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  
+}
+
+.redess {
+    width: 60px;
+    height: 80px;
+}
+
+/* 3. El texto de la derecha (Créditos) */
+.cr {
+    width: 300px; /* ¡Mismo ancho exacto que el mapa (.marcomapa)! */
+    text-align: right; /* O text-align: center, para que respete el mismo margen */
+    flex-shrink: 0;
+}
