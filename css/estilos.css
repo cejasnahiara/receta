@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tangerine:wght@400;700&display=swap');
+
 body {
   background-color:#F5C37A; /* Puedes cambiar este código de color por el que prefieras */
   margin: 0;                  /* Elimina los bordes/márgenes por defecto de la página */
@@ -14,6 +17,13 @@ h1 {
   padding: 30px 40px;                   /* Grosor/espacio interno arriba y abajo */
 
 }
+
+h1{
+  font-family: "Great Vibes", cursive;
+ font-weight: 700;
+ font-style: normal;
+}
+
 img {
   max-width: 100%;    /* Hace que la imagen sea responsiva y nunca rebase el ancho de su contenedor */
   height: auto;       /* Mantiene la proporción original para que no se deforme */
@@ -24,7 +34,7 @@ img {
 /* Estilo para los h2 ajustados al texto */
 h2 {
 color: #FAF2E8;                       /* Letra blanca */
-font-family: 'Arial', sans-serif;
+
 font-size: 2rem;
 font-weight: 700;
 background-color: #D97155;            /* Fondo naranja */
@@ -39,12 +49,12 @@ margin: 15px 0 10px 0;                /* Separación con el contenido de arriba 
 
 }
 .caligrafia {
-  font-family: 'Great Vibes', cursive; /* Aplica la fuente caligráfica */
+   /* Aplica la fuente caligráfica */
   font-size: 3rem;                   /* Tamaño grande para que luzcan los detalles */
   color: #ffffff;                      /* Color del texto (puedes cambiarlo a tu gusto) */
 }
 h2 {
-  font-family: 'Arial', cursive; /* Aplica la fuente de la imagen */
+  /* Aplica la fuente de la imagen */
   font-size: 3.5rem;                 /* Tamaño sugerido (puedes aumentarlo o reducirlo) */
   font-weight: 400;                  /* Peso normal para mantener los trazos limpios */
   color: #ffffff;                    /* Cambia el color según tu diseño */
@@ -133,8 +143,7 @@ h2 {
 
 /* Aplica la fuente Courgette a los elementos de la lista (li) */
 h2 {
-  font-family: 'Courgette', cursive !important;
-  color: #1F0703 !important;
+
   font-size: 1rem !important; /* Tamaño grande y legible */
   line-height: 1.4;
   margin-bottom: 8px;
@@ -358,6 +367,17 @@ box-sizing: border-box;
         margin: 0
 
 }
+
+
+
+h2{font-family: "Tangerine", cursive;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 40px !important;
+}
+
+
+
 nav{
 background-color: #DE4604;
 margin: 0;
@@ -371,6 +391,7 @@ justify-content: space-around;
 .rec {
     color: white; /* Pon aquí el color que quieras (por ejemplo, blanco, negro, #e86326, etc.) */
     text-decoration: none; /* Opcional: para quitarles la línea de abajo si la tienen */
+
 }
 
 .rec:hover {
@@ -380,6 +401,180 @@ button{color: white;
    background-color: #6E0303;
 
 }
-button:hover{background-color: #B50505; 
+button:hover{background-color: #B50505;
 
+}
+
+
+
+
+.logo {
+    display: inline-block; /* Asegura que la etiqueta acepte la rotación */
+    transition: transform 0.8s ease; /* Hace que el giro sea suave y dure 0.6 segundos */
+}
+
+.logo:hover {
+    transform: rotate(360deg); /* Gira una vuelta completa */
+}
+.contenedor-principal {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 10px;
+    padding: 10px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+/* 2. Sección izquierda */
+.seccion-principal {
+    flex: 2;
+    min-width: 300px;
+
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.ingredientes {
+background-color: #B83D25;
+    padding: 15px;
+}
+
+.preparación {
+background-color: #B83D25;
+    padding: 15px;
+}
+
+/* 3. Aside derecho */
+aside {
+    flex: 1;
+    min-width: 350px;
+
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-sizing: border-box;
+
+}
+
+.imagenes {
+    flex: 1;
+background-color: #B83D25;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ajuste para que las fotos llenen bien su caja sin deformarse */
+.imagenes img {
+    width: 100%;
+    height: 100%;
+    max-height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.video {
+background-color: #B83D25;
+    padding: 10px;
+}
+
+/* Ajuste para que el video de YouTube se adapte al ancho del aside */
+.video iframe {
+    width: 100%;
+    aspect-ratio: 11 / 9;
+    height: auto;
+    display: block;
+}
+.grupo-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Espacio pequeño entre el párrafo y su imagen/video */
+    flex: 1;
+}
+.imagenes img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: cover;
+    display: block;
+}
+.carousel {height: 30%;
+
+}
+#carouselExample {
+    max-width: 600px;      /* Cambia este valor si lo quieres más ancho o angosto */
+    height: 320px;         /* Ajusta esta altura a la que prefieras (ej: 300px o 350px) */
+    margin: 0 auto;        /* Centra el carrusel en la página */
+    overflow: hidden;      /* Oculta los excesos */
+    border-radius: 1rem;   /* Opcional: redondea los bordes del carrusel */
+}
+
+/* 2. Asegura que las cajas internas ocupen todo el alto del contenedor */
+#carouselExample .carousel-inner,
+#carouselExample .carousel-item {
+    height: 100%;
+}
+
+/* 3. Obliga a todas las imágenes a medir exactamente lo mismo sin deformarse */
+#carouselExample .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* Recorta proporcionalmente para que encajen perfecto */
+    display: block;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 24px; /* Espacio vertical entre la fila de arriba y la de abajo */
+    column-gap: 10px
+}
+
+.row > [class*="col-"],
+.row > [class*="receta"] {
+    display: flex;
+}
+
+/* La tarjeta ocupa el 100% del alto de su columna y organiza su contenido en columna */
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    margin: 10px;
+}
+
+/* Todas las imágenes tienen el mismo alto y se recortan sin deformarse */
+.card-img-top {
+    width: 100%;
+    height: 200px; /* Ajusta este valor si las quieres más altas o más bajas */
+    object-fit: cover;
+    display: block;
+}
+
+/* El cuerpo de la tarjeta crece y empuja el botón hacia abajo */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-text {
+    flex: 1; /* Hace que el párrafo ocupe el espacio disponible */
+}
+
+/* Mantiene el botón alineado en la parte inferior */
+.card-body .btn-solid,
+.card-body a {
+    align-self: flex-start;
+    margin-top: auto;
+}
+.targetas{display: flex;
+          justify-content: space-around;
 }
