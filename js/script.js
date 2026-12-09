@@ -1,6 +1,6 @@
   alert("Bienvenuti!  Gracias por visitar mí página. Aquí veremos la receta de la pizza más tradicional de Italia. Boun appetito!");
 
-  function bienvenida() { alert("Creadora: Nahiara Cejas\nProyecto: Receta de pizza napolitana\nEstudiante de 6° año de secundaria")}
+  function bienvenida() { alert("Creadora: Nahiara Cejas\nProyecto: Receta de pizza napolitana\nEstudiante de 6° año de secundaria\nAño 2026")}
 
   function cambiarfondo1() { document.body.style.backgroundColor = "#0B2A4A";}
 

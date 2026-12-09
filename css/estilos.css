@@ -502,7 +502,7 @@ background-color: #B83D25;
 /* Ajuste para que el video de YouTube se adapte al ancho del aside */
 .video iframe {
     width: 100%;
-    aspect-ratio: 11 / 9;
+    aspect-ratio: 16 / 9;
     height: auto;
     display: block;
 }
@@ -686,4 +686,177 @@ body.pagina-contactos .apps .redess,
 body.pagina-contactos .apps .redes {
     width: 85px !important;
     height: auto !important;
+}
+.card {
+    background-color: #A85243 !important; /* Cambia por el color de fondo que quieras */
+    border: 2px solid #A85243 !important;
+    border-radius: 15px !important;
+    overflow: hidden; /* Para que la imagen respete las esquinas redondeadas */
+}
+
+/* 2. Título de cada tarjeta (ej: "Lasagna alla bolognese") */
+.card .card-title {
+    color: #5C0F03 !important; /* Color del título */
+    font-family: 'Tangerine', cursive; /* Cambia por la fuente que uses */
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* 3. Descripción de cada tarjeta */
+.card .card-text {
+    color: #ffffff  !important; /* Color de la letra del párrafo */
+    font-family: 'Arial', sans-serif; /* Cambia por tu tipografía */
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* 4. Botón "Ver receta" (en lugar del azul de Bootstrap) */
+.card .btn,
+.card .btn-primary {
+    background-color: #802313 !important; /* Color del botón */
+    border-color: #575352 !important;
+    color: #ffffff !important; /* Color de la letra del botón */
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+}
+
+/* Efecto al pasar el mouse por encima del botón */
+.card .btn:hover,
+.card .btn-primary:hover {
+    background-color: #400E03 !important;
+    border-color: #575352 !important;
+}
+main .card .btn,
+main .card .btn-primary,
+main .card a.btn {
+    background-color: #802313 !important;
+    border-color: #575352 !important;
+    color: #ffffff !important;
+}
+
+main .card .btn:hover,
+main .card .btn-primary:hover,
+main .card a.btn:hover {
+    background-color: #400E03 !important;
+    border-color: # !important;
+}
+.targetas .card a.btn-solid.theme-primary,
+.targetas .card .btn-solid,
+.targetas .card .theme-primary {
+    background-color: #802313 !important; /* Color de fondo del botón */
+    border-color: #575352 !important;
+    color: #ffffff !important; /* Color de la letra */
+    font-family: 'Arial', sans-serif !important; /* Tipo de letra */
+    font-size: 15px !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+}
+
+/* Al pasar el mouse por encima */
+.targetas .card a.btn-solid.theme-primary:hover,
+.targetas .card .btn-solid:hover,
+.targetas .card .theme-primary:hover {
+    background-color: #400E03 !important;
+    border-color: #575352 !important;
+    color: #ffffff !important;
+}
+.tarj{display: flex;
+     justify-content: center;
+
+}
+.marcomapa {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Cámbialo a flex-start si lo prefieres alineado a la izquierda del mapa */
+  gap: 8px;
+}
+
+.marcomapa .tm {color: #611709;
+  font-family: 'Tangerine', cursive !important;
+  margin: 0;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+
+}
+/* 1. Quita los puntos (•) de ul y los números (1, 2, 3) de ol donde haya checkboxes */
+ul:has(input[type="checkbox"]),
+ol:has(input[type="checkbox"]),
+.lista-checklist {
+  list-style: none !important;
+  padding-left: 10px !important;
+  margin-top: 15px !important;
+}
+
+/* 2. Separación entre cada ítem de la lista */
+ul:has(input[type="checkbox"]) li,
+ol:has(input[type="checkbox"]) li,
+.lista-checklist li {
+  margin-bottom: 12px !important;
+}
+
+/* 3. Separa el circulito del texto y los alinea bien */
+ul:has(input[type="checkbox"]) label,
+ol:has(input[type="checkbox"]) label,
+.lista-checklist label {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 12px !important; /* Espacio entre el circulito y el texto */
+  cursor: pointer !important;
+}
+
+/* 4. Convierte el checkbox cuadrado en un circulito */
+ul input[type="checkbox"],
+ol input[type="checkbox"],
+.lista-checklist input[type="checkbox"] {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  border: 2px solid #f4c68d !important; /* Borde claro para que resalte en el fondo rojo/terracota */
+  border-radius: 50% !important; /* Redondo */
+  background-color: transparent !important;
+  margin-top: 3px !important;
+  cursor: pointer !important;
+  position: relative !important;
+}
+
+/* 5. Color del circulito cuando lo aprietas */
+ul input[type="checkbox"]:checked,
+ol input[type="checkbox"]:checked,
+.lista-checklist input[type="checkbox"]:checked {
+  background-color: #f4c68d !important;
+  border-color: #f4c68d !important;
+}
+
+/* Tilde adentro del circulito marcado */
+ul input[type="checkbox"]:checked::after,
+ol input[type="checkbox"]:checked::after,
+.lista-checklist input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: #8f2d14;
+  font-size: 13px;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* 6. Línea debajo de cada ítem (renglón) */
+ul input[type="checkbox"] + span,
+ol input[type="checkbox"] + span,
+.lista-checklist span {
+  flex: 1;
+  border-bottom: 1px solid rgba(244, 198, 141, 0.5) !important;
+  padding-bottom: 5px !important;
+}
+
+/* 7. Tacha el texto al apretar el casillero */
+ul input[type="checkbox"]:checked + span,
+ol input[type="checkbox"]:checked + span,
+.lista-checklist input[type="checkbox"]:checked + span {
+  text-decoration: line-through !important;
+  opacity: 0.65 !important;
 }
