@@ -10,7 +10,7 @@ h1 {
   font-family: 'Arial', sans-serif;     /* Tipografía */
   font-size: 4rem;                    /* Tamaño del texto */
   font-weight: 700;                     /* Negrita */
-  background-color: #e86326;            /* Fondo naranja grueso */
+             /* Fondo naranja grueso */
   width: 40%;                          /* Ocupa todo el ancho */
   text-align: center;                   /* Centra la letra del título */
   margin: 0;                            /* Elimina márgenes por defecto */
@@ -49,7 +49,9 @@ margin: 15px 0 10px 0;                /* Separación con el contenido de arriba 
 
 }
 .caligrafia {
-   /* Aplica la fuente caligráfica */
+  margin: 0;
+  text-align: center;
+    min-width: 0;
   font-size: 3rem;                   /* Tamaño grande para que luzcan los detalles */
   color: #ffffff;                      /* Color del texto (puedes cambiarlo a tu gusto) */
 }
@@ -284,22 +286,34 @@ h2 {
   color: red !important;
 }
 header{ display: flex;
+             flex-wrap: wrap;
              justify-content: space-around;
              align-items: center;
              background-color: #e86326;
              margin: 0;
-             flex-wrap: wrap;
-
+             padding: 8px 12px;
+             gap: 10px;
+             width: 100%;
+             max-width: 100%;
+             box-sizing: border-box;
 }
 .redes{ width: 60px;
        height: 60px;
+       object-fit: contain;
+       display: block;
 }
 .app{display: flex;
   flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
 }
 .logo{
 width: 100px;
 height: 100px;
+object-fit: contain;
+flex-shrink: 0;
 }
 .alinear{display: flex;
   align-content: flex-end;
@@ -577,4 +591,99 @@ background-color: #B83D25;
 }
 .targetas{display: flex;
           justify-content: space-around;
+}
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* En pantallas chicas queda centrado y compacto */
+    align-items: center;
+    background-color: #eb6326;
+    margin: 0;
+    padding: 8px 16px;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+header .logo {
+    flex-shrink: 0;
+}
+
+header h1.caligrafia {
+    margin: 0;
+    text-align: center;
+    max-width: 100%;
+    min-width: 0;
+}
+
+header .app {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* En pantallas medianas y grandes se reparten mejor hacia los lados */
+@media (min-width: 576px) {
+    header {
+        justify-content: space-between;
+        padding: 8px 32px; /* Ajusta este valor si quieres que lleguen aún más cerca de los bordes */
+    }
+}
+
+/* En pantallas muy chicas se reduce un poco el título para que no se corte */
+@media (max-width: 480px) {
+    header h1.caligrafia {
+        font-size: 40px;
+    }
+}
+.tc {display: flex;
+     justify-content: center;
+
+}
+body.pagina-contactos header {
+    justify-content: center;
+    gap: 20px;
+}
+
+body.pagina-contactos header h1.caligrafia {
+    text-align: center;
+    margin: 0;
+}
+body.pagina-contactos header .logo {
+    width: 130px; /* Ajusta este valor (por ejemplo 100px, 120px, 130px) según qué tan grande lo quieras */
+    height: auto;
+}
+body.pagina-contactos {
+    background-color: #EDAB5F; /* Pon aquí el color sólido que quieras para toda la parte inferior */
+}
+
+body.pagina-contactos main,
+body.pagina-contactos section,
+body.pagina-contactos footer,
+body.pagina-contactos div {
+    background-color: transparent;
+}
+
+/* Quita el recuadro y el subrayado del h2 de contacto */
+body.pagina-contactos h2 {
+  color: #5c1a0a !important;
+    background-color: transparent;
+    text-decoration: none;
+    border-bottom: none;
+}
+body.pagina-contactos .apps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Espacio entre cada ícono */
+    margin-top: 20px;
+}
+body.pagina-contactos .apps img,
+body.pagina-contactos .apps .redess,
+body.pagina-contactos .apps .redes {
+    width: 85px !important;
+    height: auto !important;
 }
