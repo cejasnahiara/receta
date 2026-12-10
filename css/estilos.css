@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tangerine:wght@400;700&display=swap');
 
 body {
-  background-color:#F5C37A; /* Puedes cambiar este código de color por el que prefieras */
+  background-color:#F5B784; /* Puedes cambiar este código de color por el que prefieras */
   margin: 0;                  /* Elimina los bordes/márgenes por defecto de la página */
 }
 h1 {
@@ -859,4 +859,174 @@ ol input[type="checkbox"]:checked + span,
 .lista-checklist input[type="checkbox"]:checked + span {
   text-decoration: line-through !important;
   opacity: 0.65 !important;
+}
+.grupo-aside .imagenes {
+  background-color: #B83D25 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 8px !important;
+  margin: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.grupo-aside .imagenes img,
+.grupo-aside .imagenes img.ingredientes {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 270px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+aside {
+  flex: 1 !important;
+  min-width: 250px !important;
+  height: auto !important;
+  padding: 6px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  gap: 8px !important; /* Espacio compacto entre un bloque y el siguiente */
+  box-sizing: border-box !important;
+}
+
+.grupo-aside {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important; /* Texto bien pegado a su imagen o video */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.grupo-aside .pizza,
+.grupo-aside .pizza p {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important; /* Compacta un poco el interlineado sin cambiar el tamaño de letra */
+}
+
+.grupo-aside .imagenes,
+.grupo-aside .video {
+  background-color: #B83D25 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 4px !important; /* Borde marrón fino y parejo */
+  margin: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.grupo-aside .imagenes img,
+.grupo-aside .imagenes img.ingredientes {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 270px !important;
+  object-fit: cover !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.grupo-aside .video iframe {
+  width: 100% !important;
+  aspect-ratio: 16 / 9 !important;
+  height: auto !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}aside {
+  flex: 1 !important;
+  min-width: 250px !important;
+  height: auto !important;
+  padding: 8px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  gap: 14px !important; /* Espacio parejo entre un grupo y otro */
+  box-sizing: border-box !important;
+}
+
+.grupo-aside {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important; /* Separación cómoda y pareja entre el texto y su foto/video */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.grupo-aside .pizza,
+.grupo-aside .pizza p {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.35 !important;
+}
+
+.grupo-aside .imagenes,
+.grupo-aside .video {
+  background-color: #B83D25 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 4px !important;
+  margin: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.grupo-aside .imagenes img,
+.grupo-aside .imagenes img.ingredientes {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 270px !important;
+  object-fit: cover !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.grupo-aside .video iframe {
+  width: 100% !important;
+  aspect-ratio: 16 / 9 !important;
+  height: auto !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+aside .grupo-aside {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+aside .grupo-aside .pizza,
+aside .grupo-aside .pizza p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+aside .grupo-aside .video {
+  background-color: #B83D25 !important;
+  padding: 4px !important;
+  margin: 0 !important;
+}
+
+aside .grupo-aside .video iframe {
+  width: 100% !important;
+  aspect-ratio: 16 / 9 !important;
+  height: auto !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.botones{display: flex;
+  justify-content: space-around;
 }
